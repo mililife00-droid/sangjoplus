@@ -652,6 +652,12 @@ function submitJoin(e){
   }).then(r=>{
     if(r.ok){
       document.getElementById('join-success').style.display='block';
+      // 쿠폰 문자 자동 발송 (실패해도 가입 완료 화면 유지)
+      fetch('https://script.google.com/macros/s/AKfycbznAswc8zvDIgpfNGUKz6NY9aEkU5h4xVwhVcojhheYMi4MACxxUHN3lIBwki5SmPBx/exec',{
+        method:'POST',
+        headers:{'Content-Type':'text/plain;charset=utf-8'},
+        body:JSON.stringify({token:'miri-coupon-2026',name:name,phone:phone,region:region,plan:plan})
+      }).catch(function(){});
       // SMS 알림 발송
       const smsBody=`[상조플러스 가입알림]\n이름: ${name}\n연락처: ${phone}\n지역: ${region||'-'}\n상품: ${plan||'-'}`;
       window.open(`sms:010-5416-6111?body=${encodeURIComponent(smsBody)}`);
