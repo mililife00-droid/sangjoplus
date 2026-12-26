@@ -44,3 +44,8 @@ li{margin:5px 0}
 .related a{border:1px solid #c8956c;color:#5a3e2b;border-radius:20px;padding:6px 14px;font-size:13px;text-decoration:none}
 footer{background:#2c1e14;color:#a89888;font-size:12px;padding:28px 5%;text-align:center}
 @media (max-width:600px){h1{font-size:24px}.cards{grid-template-columns:1fr}}
+.nav-cta{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.nav-kakao{background:#FEE500;color:#000;padding:7px 14px;border-radius:20px;font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap}
+@media (max-width:768px){.nav-cta .nav-tel,.nav-cta .nav-kakao{padding:6px 9px;font-size:11px}}
+.mbar{display:none}
+@media (max-width:768px){body{padding-bottom:52px}.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;box-shadow:0 -2px 10px rgba(0,0,0,.08)}.mbar a{flex:1;text-align:center;padding:14px 0;font-size:15px;line-height:24px;font-weight:700;text-decoration:none;white-space:nowrap}.mbar .m-tel{background:#b8860b;color:#fff}.mbar .m-kakao{background:#FEE500;color:#000}}
