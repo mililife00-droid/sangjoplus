@@ -743,8 +743,9 @@ function submitReview(){
   const d=new Date();const date=`${d.getFullYear()}.${String(d.getMonth()+1).padStart(2,'0')}.${String(d.getDate()).padStart(2,'0')}`;
   const card=document.createElement('div');card.className='rv-card';
   card.innerHTML=`<span style="color:#c8956c;font-size:13px">${'★'.repeat(selStar)}${'☆'.repeat(5-selStar)}</span><h3 style="font-size:15px;font-weight:600;color:#3a2a1e;margin:8px 0">${t}</h3><p style="font-size:13px;color:#6b5c50;line-height:1.7;margin-bottom:12px">"${b}"</p><div style="display:flex;justify-content:space-between;font-size:12px;color:#9a8a80;border-top:1px solid #f0ebe4;padding-top:10px"><span>${a}</span><span>${date}</span></div>`;
-  reviews.unshift({title:t,body:b,author:a,date:date});
-  saveReviews();
+  userReviews.unshift({title:t,body:b,author:a,date:date});
+  saveUserReviews();
+  reviews=[...userReviews,...reviewData];
   renderReviews();
   document.getElementById('rv-title').value='';document.getElementById('rv-author').value='';document.getElementById('rv-body').value='';
   selStar=5;updateStars();toggleReviewForm();showToast('후기가 등록되었습니다 ✓');
