@@ -227,6 +227,11 @@ section{padding:72px 5%}
 .mbar{display:none}
 @media (max-width:768px){body{padding-bottom:52px}.mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:90;box-shadow:0 -2px 10px rgba(0,0,0,.08)}.mbar a{flex:1;text-align:center;padding:14px 0;font-size:15px;line-height:24px;font-weight:700;text-decoration:none;white-space:nowrap}.mbar .m-tel{background:#b8860b;color:#fff}.mbar .m-kakao{background:#FEE500;color:#000}}
 @media (max-width:768px){.nav-inner{flex-wrap:wrap;height:auto;padding:10px 0 8px}.nav-links{order:3;width:100%}.hero{margin-top:78px}}
+/* 지역 안내 */
+.region-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.region-grid a{display:flex;align-items:center;justify-content:center;min-height:60px;padding:14px 12px;background:#10213A;color:#fff;border:1px solid #C9A667;border-radius:14px;font-size:15px;font-weight:600;line-height:1.4;text-align:center;text-decoration:none;word-break:keep-all;transition:background .2s,color .2s}
+.region-grid a:hover,.region-grid a:focus-visible{background:#C9A667;color:#10213A}
+@media (max-width:768px){.region-grid{grid-template-columns:repeat(2,1fr);gap:10px}.region-grid a{font-size:13px;padding:12px 6px}}
 </style>
 </head>
 <body>
@@ -413,6 +418,25 @@ section{padding:72px 5%}
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- 지역 안내 -->
+<section id="region" style="padding:72px 5%;background:#fdf8f3">
+  <div style="max-width:1000px;margin:0 auto">
+    <div class="section-label">지역 안내</div>
+    <h2 class="section-title">우리 지역 후불제 상조 안내</h2>
+    <p class="section-sub">지역별 장례식장·화장장 요금과 실제 진행 사례를 정리했습니다.</p>
+    <div class="region-grid">
+      <a href="/region/seoul/">서울 후불제 상조</a>
+      <a href="/region/goyang/">고양·일산 후불제 상조</a>
+      <a href="/region/incheon/">인천 후불제 상조</a>
+      <a href="/region/uijeongbu/">의정부 후불제 상조</a>
+      <a href="/region/bucheon/">부천 후불제 상조</a>
+      <a href="/region/paju/">파주 후불제 상조</a>
+      <a href="/region/gimpo/">김포 후불제 상조</a>
+      <a href="/region/yangju/">양주 후불제 상조</a>
+    </div>
   </div>
 </section>
 
